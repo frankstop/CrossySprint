@@ -1,0 +1,25 @@
+{
+  "name": "Crossy Sprint",
+  "short_name": "Sprint",
+  "description": "Cross icy roads, rivers, and rails in an original arcade hopper.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#08172b",
+  "theme_color": "#08172b",
+  "icons": [
+    {
+      "src": "./assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
