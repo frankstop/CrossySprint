@@ -1,10 +1,10 @@
-const CACHE_NAME = "crossy-sprint-v7";
+const CACHE_NAME = "crossy-sprint-v8";
 const CORE_FILES = [
   "./",
   "./index.html",
   "./style.css?v=7",
   "./manifest.webmanifest",
-  "./src/main.js?v=6",
+  "./src/main.js?v=7",
   "./src/game/core.js?v=5",
   "./src/input/inputs.js?v=5",
   "./src/rendering/renderer.js?v=6",

@@ -57,6 +57,9 @@ function startRun() {
   previousCoins = 0;
   ui.hideScreens();
   audio.button();
+  if (window.embedAnalytics) {
+    window.embedAnalytics.startRun("CrossySprint", () => state.score);
+  }
 }
 
 function confirmAction() {
@@ -159,6 +162,7 @@ function frame(now) {
   }
 
   if (previousMode !== state.mode && state.mode === "dead") {
+    if (window.embedAnalytics) window.embedAnalytics.endRun("lose", state.score);
     saveBestScore(state.bestScore);
     progress.bestScore = state.bestScore;
     if (state.newBest) audio.best();
